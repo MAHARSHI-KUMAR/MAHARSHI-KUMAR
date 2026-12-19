@@ -66,3 +66,19 @@ An Android application designed to help people access government service informa
 ---
 
 ⭐ Thanks for visiting my profile!
+
+## 🧰 Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,kotlin,python,androidstudio,git,github" />
+</p>
+
+## 📊 GitHub Statistics
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=MAHARSHI-KUMAR&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MAHARSHI-KUMAR&theme=tokyonight" />
+</p>
