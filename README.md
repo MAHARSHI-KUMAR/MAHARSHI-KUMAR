@@ -1,16 +1,68 @@
-## Hi there 👋
+# 👋 Hi, I'm Maharshi Kumar
 
-<!--
-**MAHARSHI-KUMAR/MAHARSHI-KUMAR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 B.Tech Computer Science & Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science and Engineering student passionate about programming, Android development, and creating applications that solve real-world problems.
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech – Computer Science and Engineering (3rd Year)
+- 💻 Interested in Java, Kotlin and Python
+- 📱 Learning Android Application Development
+- 🚀 Building practical software projects
+- 🌱 Exploring Backend Development and Database Management
+- 🎯 Aspiring Software Engineer
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Java
+- Kotlin
+- Python
+
+**Development Technologies**
+- Android Studio
+- Jetpack Compose
+- Git
+- GitHub
+
+**Currently Learning**
+- Backend Development
+- REST APIs
+- Database Management
+
+---
+
+## 🚀 Featured Project
+
+### ManaSeva
+
+An Android application designed to help people access government service information and guidance easily.
+
+**Technologies:** Kotlin, Jetpack Compose
+
+---
+
+## 🎯 My Goals
+
+- Improve my programming skills.
+- Build professional applications.
+- Learn full-stack development.
+- Work on real-world projects.
+- Grow as a software developer.
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: [Maharshi Kumar](https://github.com/MAHARSHI-KUMAR)
+
+---
+
+⭐ Thanks for visiting my profile!
